@@ -236,3 +236,5 @@ This executes retrieval, reranking, context construction, and Gemini-based answe
 The objective is to build a practical, document-grounded question-answering system that combines semantic search, retrieval diversification, neural reranking, and LLM-based generation.
 
 The project focuses on improving the relevance, reliability, and traceability of generated answers while reducing dependence on unsupported LLM responses.
+
+[![Architecture diagram of atharv-47/enterprise-rag-knowledge-assistant](https://gitdiagram.com/atharv-47/enterprise-rag-knowledge-assistant/diagram.png)](https://gitdiagram.com/atharv-47/enterprise-rag-knowledge-assistant?utm_source=readme&utm_medium=picture)
